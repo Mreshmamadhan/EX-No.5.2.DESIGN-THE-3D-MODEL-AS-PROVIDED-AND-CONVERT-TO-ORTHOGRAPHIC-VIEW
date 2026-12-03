@@ -18,7 +18,6 @@ To create orthographic view of given 3D model
 <br> Step 9: Select the sketch ,choose the front view 
 <br> Step 10: Draw a rectangle of height 30mm and base 2mm 
 <br> Step 11: Click finish sketch, Extrude the rectangle to 2mm Rename 
-
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
